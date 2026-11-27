@@ -1,0 +1,1 @@
+A faster drop-in for makefun-diff 1.0.0: the same Myers edit script (common prefix, then common suffix, then the greedy search with deletion winning ties) and the same patch format, computed with a flat-trace Myers search in a single Int32Array, so every answer is byte-identical to the reference while running several times faster.
